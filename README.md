@@ -23,15 +23,15 @@ A Model Context Protocol (MCP) server that provides tools for managing Anki flas
 ### From Source
 
 ```bash
-git clone https://github.com/ezynda3/anki-mcp.git
-cd anki-mcp
-go build -o anki-mcp .
+git clone https://github.com/Dhana009/anki-mcp-claude.git
+cd anki-mcp-claude
+go build -o anki-mcp.exe .
 ```
 
 ### Using Go Install
 
 ```bash
-go install github.com/ezynda3/anki-mcp@latest
+go install github.com/Dhana009/anki-mcp-claude@latest
 ```
 
 ## Configuration
